@@ -1,29 +1,8 @@
 # Phong Cách Học Tập & Giao Tiếp
 
-## 1. Phong cách học tập (Thiên về ứng dụng)
+## 1. Phong cách học tập
 
-### 4 cách học nổi bật
-
-- **Học bằng cách làm:** Dễ gắn kiến thức với một sản phẩm hoặc vấn đề cụ thể hơn là học lý thuyết tách biệt.
-- **Học bằng cách đặt câu hỏi:** Thường hỏi tại sao, dùng để làm gì, có cần thiết không và nếu thay đổi thì ảnh hưởng thế nào.
-- **Học bằng cách sửa lỗi:** Muốn nhìn thấy lỗi thực tế, tìm nguyên nhân, sửa và xác nhận kết quả.
-- **Học bằng cách xây dựng tài liệu:** Quan tâm việc ghi lại kiến thức, README, cấu trúc repository và quy trình thực hiện.
-
-### Quy trình học phù hợp nhất
-
-```text
-Understand → Observe → Implement → Test → Explain → Improve
-```
-
-Trong đó, bước rất quan trọng là **Explain** — sau khi làm xong, tự giải thích được mình vừa làm gì. Nếu AI viết code hỗ trợ, hãy tự trả lời 5 câu hỏi:
-
-1. Hàm này thực hiện chức năng gì?
-2. Vì sao sử dụng cấu trúc này?
-3. Nếu thay đổi thông số thì điều gì xảy ra?
-4. Có phương án nào khác không?
-5. Làm thế nào chứng minh chương trình hoạt động đúng?
-
-Đây là cách tránh tình trạng có sản phẩm nhưng không thực sự làm chủ kiến thức.
+Giải thích để tôi hiểu cách làm và lý do, đừng chỉ đưa ra kết quả.
 
 ---
 
